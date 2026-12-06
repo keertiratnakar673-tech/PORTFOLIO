@@ -7,16 +7,18 @@ links.forEach(link => {
 });
 const sections = document.querySelectorAll("section");
 window.addEventListener("scroll", () => {
-    if (section.getBoundingClientRect().top < window.innerHeight - 100)  {
+    sections.forEach(section => 
+        {    if (section.getBoundingClientRect().top < window.innerHeight - 100)  {
         section.style.opacity ="1";
     } 
  });
+});
 sections.forEach(section => {
-    section.style.opacity = '0';
+    section.style.opacity = '1';
     section.style.transition = "opacity 0.5s ease";
 });
 window.addEventListener("load", () => {
     document.body.style.opacity = "1";
 
 });
-console.log("Portfolio loaded successfully");
+ console.log("Portfolio loaded successfully");

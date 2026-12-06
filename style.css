@@ -3,7 +3,7 @@ body { font-family: Arial; background: #f5f4ef; color: #292d32; line-height: 1.6
 header { display: flex; justify-content: space-between; padding:20px 8%; background: white; align-items: center; }
 header h2 {color: #52796f;}
 nav a {text-decoration:none;color:#292d32;margin:8px;}
-section{padding:55ox 10%;}
+section{padding:55px 10%;}
 #home {background: #e5eee9; padding:90px 10%;}
 #home h1 {font-size: 40px; color:#354f52;}
 h2 {margin-bottom: 15px;}
